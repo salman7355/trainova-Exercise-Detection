@@ -39,7 +39,7 @@ if __name__ == '__main__':
     parser.add_argument('-source', "--source", required=True, help="Path to video source", type=str)
     args = parser.parse_args()
 
-    exercise_type = args.type  # ✅ renamed from 'type' to avoid shadowing the built-in
+    exercise_type = args.type  
     source = int(args.source) if args.source.isdigit() else args.source
 
     gym = GymLytics()

@@ -8,7 +8,7 @@ class ThreadedCamera(object):
 
     def __init__(self, src=0):
 
-        # ✅ CAP_DSHOW is Windows-only; use CAP_ANY on other platforms
+        
         backend = cv2.CAP_DSHOW if platform.system() == "Windows" else cv2.CAP_ANY
 
         self.capture = cv2.VideoCapture(

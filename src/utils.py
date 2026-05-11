@@ -3,7 +3,7 @@ import cv2
 import numpy as np
 
 
-# ✅ Replacement for removed mediapipe internal function
+
 def _normalized_to_pixel_coordinates(normalized_x, normalized_y, image_width, image_height):
     if normalized_x is None or normalized_y is None:
         return None
